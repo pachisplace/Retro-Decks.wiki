@@ -5,5 +5,10 @@ Welcome to the Retro-Decks wiki! Just a collection of all of my Retro Decks in o
 
 ![SolgaleoLOT](https://github.com/pachisplace/Retro-Decks/assets/139021695/acd9be24-3528-4ecd-ae0b-cb468966eb85)
 
+ZoroPod LOT
+
+
+![ZoroPod LOT](https://github.com/pachisplace/Retro-Decks/assets/139021695/47250bd9-fc6e-4473-9253-63da8e8fd4b7)
+
 
 

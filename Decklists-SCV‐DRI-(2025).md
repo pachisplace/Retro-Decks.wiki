@@ -4,4 +4,4 @@ I had just moved to Australia when I started reaching back out to local leagues 
 
 Between playing events in Japan and Australia, this is an important point in my life that - once again - I'd like to eternally remember through Pokémon Cards. 
 
-![](https://imgur.com/a/CSOdw6W)
+![pokemon-scarlet-violet-promo-art](https://github.com/user-attachments/assets/a8118458-1152-4f3d-ab47-082c20ef0374)

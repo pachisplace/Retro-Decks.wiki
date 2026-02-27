@@ -46,7 +46,7 @@ Blacephalon GX SUM-LOT
 
 Sceptile GX SUM-LOT
 
-!![alt](https://imgur.com/undefined)
+![SceptileLOT](https://imgur.com/undefined)
 
 
 

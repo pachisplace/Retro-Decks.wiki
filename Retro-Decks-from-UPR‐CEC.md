@@ -2,3 +2,57 @@ Ultra Prism through to Cosmic Eclipse is quite a jarring format for many, since 
 
 ![desktop-wallpaper-pokemon-card-game-tag-team-pokemon](https://github.com/user-attachments/assets/c0b38894-c63d-4c07-a1e9-9e997b66b135)
 
+NuzzleBox UPR-CEC
+
+![pika](https://github.com/user-attachments/assets/9e09f82d-4262-4f0f-b648-f3f965f95c4c)
+
+PikaRom UPR-CEC
+
+![pikarom](https://github.com/user-attachments/assets/2f94468e-df7f-4ecb-9fca-bf370220aedf)
+
+Alolan Eggs Stall UPR-CEC
+
+![alolaneggs](https://github.com/user-attachments/assets/aa39265a-2fce-4eb1-ac64-f880555b4026)
+
+Arceus, Dialga & Palkia Keldeo UPR-CEC
+
+![adp](https://github.com/user-attachments/assets/187c5fe3-dd78-4496-84ea-fcea9d217ff9)
+
+Gardevoir & Sylveon GX UPR-CEC
+
+![gardeon](https://github.com/user-attachments/assets/72955b76-c631-42dd-ab5e-d276bc57c0aa)
+
+ReshiZard UPR-CEC
+
+![reshizard](https://github.com/user-attachments/assets/b6964c7a-f783-4a63-9473-87d67fe44e1d)
+
+QuagNag UPR-CEC
+
+![quagnag](https://github.com/user-attachments/assets/a5f34220-4e50-437f-b7df-867b5188f848)
+
+TinaTags UPR-CEC
+
+![tinatags](https://github.com/user-attachments/assets/73e3cd92-cfbd-4b03-ad26-56f3caef7f46)
+
+MewThree UPR-CEC
+
+![mew3](https://github.com/user-attachments/assets/0c06e1a0-314f-42da-8f37-a311a3f4ffcc)
+
+DarkBox UPR-CEC
+
+![darkbox](https://github.com/user-attachments/assets/140e7835-b6ac-4854-a003-1e2e433d5526)
+
+Baby Blowns UPR-CEC
+
+![blowns](https://github.com/user-attachments/assets/c519ad00-6c67-45d2-b725-5ff5b3471a24)
+
+Pidgey Stall UPR-CEC
+
+![pidgey](https://github.com/user-attachments/assets/a4545814-297a-470f-9bca-c176309d086b)
+
+Florges Dolls Stall UPR-CEC 
+
+![dolls](https://github.com/user-attachments/assets/ceaa65d6-d043-46db-a5aa-f929556c5d1d)
+
+
+

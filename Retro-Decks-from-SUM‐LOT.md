@@ -48,6 +48,15 @@ Sceptile GX SUM-LOT
 
 ![sceptile](https://github.com/user-attachments/assets/de44563b-6f07-4e6e-8bf0-4899aba8cba1)
 
+Granbull SUM-LOT
 
+![granbull](https://github.com/user-attachments/assets/af111193-260d-4288-bfed-abc0c70b750d)
 
+VikaRay SUM-LOT
+
+![ray](https://github.com/user-attachments/assets/00220d9e-541a-422c-ae33-0a81121f775c)
+
+Passimian SUM-LOT
+
+![pass](https://github.com/user-attachments/assets/ffd2be1c-9eb6-409a-962e-50ebfc4a705d)
 

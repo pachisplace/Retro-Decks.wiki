@@ -71,3 +71,28 @@ DECK'S THAT DON'T FIT CURRENT GAUNTLETS
 - Zacian V and PokeDoll's 
 - Obstagoon and Decidueye
 - 
+
+DECKS FROM HGSS-LTR (LEGACY FORMAT)
+- Archeops + Friends
+- Blastoise
+- Darkeops
+- Darkrai-EX
+- Empire
+- Flareon
+- FluffyChomp
+- Flygon
+- Ho-Oh-EX
+- Klinklang
+- LandoMewtwo
+- Lugia-EX
+- Ninetales Amoongus
+- RayEels
+- Sableye Lock
+- Shedinja Ninjask
+- ToolDrop Trubbish
+- TDK
+- Vileplume Dusknoir
+- Vileplume Walls
+- Virizion Genesect
+- Weavile Eggs
+- Zebstrika

@@ -1,1 +1,36 @@
 Here are a list of decks I want to build. 
+
+SUM-LOT
+
+- Dusk Mane Necrozma and Magnezone (Magnetic Circuit) 
+- White Kyurem (Freezing Flames)
+- Alolan Exeggutor (Baby) 
+- Glaceon GX
+- Miltank and Zoroark (Whitney Box) 
+- Zoroark and Gyarados (Baby)
+- Zoroark and Greninja GX
+- Solgaleo GX (PC)
+- Meganium and Greninja GX (Shintaro Ito deck)
+- Meganium Spread (PC)
+- BuzzGarb Weavile
+- Honchkrow and Tapu Koko (PC) 
+- Baby Steelix 
+- Regigigas Hoopa Wall Stall (PC)
+- Metagross GX
+- Beast Box (Stakataka Version - PC)
+- Ho-Oh and Salazzle GX (PC)
+- Wishiwashi GX and Baby (PC)
+- Empoleon and Swampert (PC)
+
+ULTRA PRISM TO COSMIC ECLIPSE
+- Giratina and Garchomp GX
+- Persian Checkmate
+- Rampardos Baby
+- Aerodactyl GX and Carracosta
+- Charizard Baby 
+- Spiritomb Baby Toolbox 
+- Buzzwole and Pheromosa
+- Chandelure Baby
+- Lucario & Melmetal Stall
+- Blissey and Welder Box
+

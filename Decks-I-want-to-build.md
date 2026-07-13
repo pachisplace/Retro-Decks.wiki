@@ -47,6 +47,22 @@ PRIMAL CLASH TO GUARDIANS RISING
 - Solgaleo GX
 - Xerneas Break
 - Rainbow Road Xerneas
+- Yveltal EX
+
+DECKS FROM BREAKTHROUGH - CELESTIAL STORM
+- Banette Garb
+- Buzz Garb]
+- Buzz Roc
+- Golisopod Garb
+- Greninja Break
+- Malamar
+- Rayquaza-GX
+- Ultra Beast Box
+- Yveltal BREAK 
+- Zoroark Garb
+- Zoroark Gallade
+- Zoroark Golisopod
+
 
 DECK'S THAT DON'T FIT CURRENT GAUNTLETS
 - Gardevoir EX (SVI)

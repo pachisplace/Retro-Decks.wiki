@@ -47,5 +47,3 @@ PRIMAL CLASH TO GUARDIANS RISING
 - Solgaleo GX
 - Xerneas Break
 - Rainbow Road Xerneas
-
-BREAKTHROUGH TO FORBIDDEN LIGHT

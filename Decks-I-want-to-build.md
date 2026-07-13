@@ -47,3 +47,11 @@ PRIMAL CLASH TO GUARDIANS RISING
 - Solgaleo GX
 - Xerneas Break
 - Rainbow Road Xerneas
+
+DECK'S THAT DON'T FIT CURRENT GAUNTLETS
+- Gardevoir EX (SVI)
+- Charizard EX and Pidgeot EX
+- Blissey V
+- Zacian V and PokeDoll's 
+- Obstagoon and Decidueye
+- 

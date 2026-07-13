@@ -34,3 +34,18 @@ ULTRA PRISM TO COSMIC ECLIPSE
 - Lucario & Melmetal Stall
 - Blissey and Welder Box
 
+PRIMAL CLASH TO GUARDIANS RISING
+- Zoroark Break
+- Vespiquen Bee Revenge
+- Darkrai and Dragonair
+- Volcanion EX
+- Mega Rayquaza EX
+- Metagross GX
+- Gyarados Baby (AOR)
+- Despair Ray Mega Gardevoir EX
+- Lapras GX
+- Solgaleo GX
+- Xerneas Break
+- Rainbow Road Xerneas
+
+BREAKTHROUGH TO ULTRA PRISM

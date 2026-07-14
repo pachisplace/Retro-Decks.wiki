@@ -1,0 +1,1 @@
+Plan to use as storage for Riftbound Decklists

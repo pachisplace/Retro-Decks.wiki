@@ -1,0 +1,1 @@
+1 x Reshiram Zekrom TT GX

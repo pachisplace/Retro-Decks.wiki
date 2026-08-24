@@ -2,3 +2,4 @@
 - 2 x Espeon Deoxys TT GX
 - 1 Raichu Raichu TT GX
 - 1 x Mew and Mewtwo TT GX
+- 2 x ADP TT GX

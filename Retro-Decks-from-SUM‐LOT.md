@@ -60,3 +60,7 @@ Passimian SUM-LOT
 
 ![pass](https://github.com/user-attachments/assets/ffd2be1c-9eb6-409a-962e-50ebfc4a705d)
 
+Miltank Box SUM-LOT
+<img width="943" height="498" alt="image" src="https://github.com/user-attachments/assets/f8f64695-54db-4ad0-99d3-6f52b8728263" />
+
+

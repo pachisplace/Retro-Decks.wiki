@@ -13,6 +13,68 @@ PRC-GRI
 2 x Lysandre
 4 x Float Stone
 
+Swamp Empoleon
+3 nest ball
+3 rare candy 
+3 guzma 
+1 70hp Mudkip
+
+Dusk Magnezone
+1 Stevens resolve 
+2 Guzma 
+2 fisherman 
+1 lady 
+4 nest ball
+4 rare candy 
+
+GG END TINACHOMP
+1 Lt Surge
+1 Dusk stone
+1 Karate Belt
+
+WHIMSICOTT GX
+3 Porygon 60HP (UNB)
+1 Whimsicott GX FULL ART
+4 60HP COTTONEE
+3 Rare Candy
+1 Triple Accel
+1 Unit Energy FAIRY dark FIGHTING
+
+SALAZZLE UNOWN HAND
+4 Salandit Dragon Majesty (Call for Family) 
+1 Roast Reveal Salazzle 
+3 Fire Crystal 
+1 Heat Factory
+4 Looker
+3 Nest Ball
+1 Ultra Ball
+4 Whitney
+6 Fire Energy
+1 Ditto Prism 
+
+HITMONCOMBO
+1 Hitmonchan 
+1 Hitmontop
+1 Victini Lost Thunder (SowSow) 
+1 Mr mime Team Up (scoop up block) 
+3 Guzma
+1 Team Rocket’s Harassment 
+4 Nest Ball
+2 Ultra Ball
+4 UNIT ENERGY FIGHTING
+
+POWERFUL SLAP BLISSEY
+1 Ditto Prism
+1 Salandit (DRM) 
+2 Salazzle (Roast Reveal)
+2 Guzma
+4 Ultra Ball
+4 Nest Ball
+3 Fire Crystal
+1 Heat Factory
+9 Fire Energy
+4 Triple Acceleration
+  BLISSEY DECKBOX
 
 
 

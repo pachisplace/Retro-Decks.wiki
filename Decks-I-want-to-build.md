@@ -1,6 +1,6 @@
 Here are a list of decks I want to build. 
 
-SUM-LOT
+SUM-LOT (Green & Petrol)
 
 - Dusk Mane Necrozma and Magnezone (Magnetic Circuit)🟡 
 - White Kyurem (Freezing Flames)
@@ -22,7 +22,7 @@ SUM-LOT
 - Wishiwashi GX and Baby (PC)
 - Empoleon and Swampert (PC)🟡
 
-ULTRA PRISM TO COSMIC ECLIPSE
+ULTRA PRISM TO COSMIC ECLIPSE (Orange and Blue)
 - Giratina and Garchomp GX🟡
 - Persian Checkmate
 - Rampardos Baby
@@ -34,7 +34,7 @@ ULTRA PRISM TO COSMIC ECLIPSE
 - Lucario & Melmetal Stall
 - Blissey and Welder Box🟡
 
-PRIMAL CLASH TO GUARDIANS RISING
+PRIMAL CLASH TO GUARDIANS RISING (Black)
 - Zoroark Break
 - Vespiquen Bee Revenge
 - Darkrai and Dragonair

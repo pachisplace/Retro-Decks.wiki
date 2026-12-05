@@ -13,7 +13,7 @@ SUM-LOT (Green & Petrol)
 - Meganium and Greninja GX (Shintaro Ito deck)
 - Meganium Spread (PC)
 - BuzzGarb Weavile
-- Honchkrow and Tapu Koko (PC) 
+- Honchkrow and Tapu Koko (PC) 🟡
 - Baby Steelix 
 - Regigigas Hoopa Wall Stall (PC)
 - Metagross GX

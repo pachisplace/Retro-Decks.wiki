@@ -10,7 +10,7 @@ SUM-LOT (Green & Petrol)
 - Zoroark and Gyarados (Baby)
 - Zoroark and Greninja GX
 - Solgaleo GX (PC)
-- Meganium and Greninja GX (Shintaro Ito deck)
+- Meganium and Greninja GX (Shintaro Ito deck) 🟡
 - Meganium Spread (PC)
 - BuzzGarb Weavile
 - Honchkrow and Tapu Koko (PC) 🟡

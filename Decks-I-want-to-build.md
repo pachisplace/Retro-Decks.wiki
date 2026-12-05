@@ -2,11 +2,11 @@ Here are a list of decks I want to build.
 
 SUM-LOT
 
-- Dusk Mane Necrozma and Magnezone (Magnetic Circuit) 
+- Dusk Mane Necrozma and Magnezone (Magnetic Circuit)🟡 
 - White Kyurem (Freezing Flames)
 - Alolan Exeggutor (Baby) 
 - Glaceon GX
-- Miltank and Zoroark (Whitney Box) 
+- Miltank and Zoroark (Whitney Box)🟡 
 - Zoroark and Gyarados (Baby)
 - Zoroark and Greninja GX
 - Solgaleo GX (PC)
@@ -20,26 +20,26 @@ SUM-LOT
 - Beast Box (Stakataka Version - PC)
 - Ho-Oh and Salazzle GX (PC)
 - Wishiwashi GX and Baby (PC)
-- Empoleon and Swampert (PC)
+- Empoleon and Swampert (PC)🟡
 
 ULTRA PRISM TO COSMIC ECLIPSE
-- Giratina and Garchomp GX
+- Giratina and Garchomp GX🟡
 - Persian Checkmate
 - Rampardos Baby
 - Aerodactyl GX and Carracosta
-- Charizard Baby 
+- Charizard Baby🟡 
 - Spiritomb Baby Toolbox 
 - Buzzwole and Pheromosa
 - Chandelure Baby
 - Lucario & Melmetal Stall
-- Blissey and Welder Box
+- Blissey and Welder Box🟡
 
 PRIMAL CLASH TO GUARDIANS RISING
 - Zoroark Break
 - Vespiquen Bee Revenge
 - Darkrai and Dragonair
 - Volcanion EX
-- Mega Rayquaza EX
+- Mega Rayquaza EX🟡
 - Metagross GX
 - Gyarados Baby (AOR)
 - Despair Ray Mega Gardevoir EX
@@ -51,7 +51,7 @@ PRIMAL CLASH TO GUARDIANS RISING
 
 DECKS FROM BREAKTHROUGH - CELESTIAL STORM
 - Banette Garb
-- Buzz Garb]
+- Buzz Garb
 - Buzz Roc
 - Golisopod Garb
 - Greninja Break
@@ -65,14 +65,14 @@ DECKS FROM BREAKTHROUGH - CELESTIAL STORM
 
 
 DECK'S THAT DON'T FIT CURRENT GAUNTLETS
-- Gardevoir EX (SVI)
-- Charizard EX and Pidgeot EX
-- Blissey V
-- Zacian V and PokeDoll's 
+- Gardevoir EX (SVI) 
+- Charizard EX and Pidgeot EX 
+- Blissey V 
+- Zacian V and PokeDoll's 🟡
 - Obstagoon and Decidueye
 - 
 
-DECKS FROM HGSS-LTR (LEGACY FORMAT)
+DECKS FROM HGSS-LTR (LEGACY FORMAT) 🟡
 - Archeops + Friends
 - Blastoise
 - Darkeops

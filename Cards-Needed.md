@@ -95,3 +95,13 @@ MEGA RAY
 1 MALLOW
 1 PROF KUKUI
 1 MAGEARNA EX
+
+KOKO SPREAD
+1 Unit Energy FDF
+2 Counter Energy
+4 Ultra Ball
+2 Sneasel (Sneaky Smash)
+1 Honchkrow GRI
+2 Murkrow GRI
+1 Tapu Koko (Flying Flip)
+

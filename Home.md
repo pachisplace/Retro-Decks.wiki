@@ -1,4 +1,4 @@
-Welcome to the Retro-Decks wiki! Here I will be trying to catalogue all of my retro decks with the menu on the left also detailing which format they are from. On this home page, you will find a list of staples I am always happy to trade for as well as a list of cards I am actively searching for right now! 
+Welcome to the Retro-Decks wiki! Here I will be trying to catalogue all of my retro decks with the menu on the right also detailing which format they are from. On this home page, you will find a list of staples I am always happy to trade for as well as a list of cards I am actively searching for right now! 
 
 Feel free to build or use any of the lists, whilst some of them are my own some of them are also taken from Limitless and thus credit goes to their creator. 
 

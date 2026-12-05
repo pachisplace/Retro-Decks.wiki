@@ -3,7 +3,7 @@ Here are a list of decks I want to build.
 SUM-LOT (Green & Petrol)
 
 - Dusk Mane Necrozma and Magnezone (Magnetic Circuit)🟡 
-- White Kyurem (Freezing Flames)
+- White Kyurem (Freezing Flames) 🟡
 - Alolan Exeggutor (Baby) 
 - Glaceon GX
 - Miltank and Zoroark (Whitney Box)🟡 

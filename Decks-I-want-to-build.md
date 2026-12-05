@@ -28,7 +28,7 @@ ULTRA PRISM TO COSMIC ECLIPSE (Orange and Blue)
 - Rampardos Baby
 - Aerodactyl GX and Carracosta
 - Charizard Baby🟡 
-- Spiritomb Baby Toolbox 
+- Spiritomb Baby Toolbox 🟡
 - Buzzwole and Pheromosa
 - Chandelure Baby
 - Lucario & Melmetal Stall

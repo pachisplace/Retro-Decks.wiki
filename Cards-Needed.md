@@ -105,3 +105,13 @@ KOKO SPREAD
 2 Murkrow GRI
 1 Tapu Koko (Flying Flip)
 
+GRENINJA MEGANIUM
+2 Ultra Ball
+3 Switch
+4 Rare Candy
+2 Gladion
+2 Guzma
+4 Looker
+1 Greninja GX
+2 Chikorita (70hp)
+

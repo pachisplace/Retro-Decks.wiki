@@ -26,7 +26,7 @@ ULTRA PRISM TO COSMIC ECLIPSE (Orange and Blue)
 - Giratina and Garchomp GX🟡
 - Persian Checkmate
 - Rampardos Baby
-- Aerodactyl GX and Carracosta
+- Aerodactyl GX and Carracosta 🟡
 - Charizard Baby🟡 
 - Spiritomb Baby Toolbox 🟡
 - Buzzwole and Pheromosa

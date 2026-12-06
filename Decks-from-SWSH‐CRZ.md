@@ -8,4 +8,6 @@ Please enjoy checking out my SwSh - CRZ lists!
 
 <img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/85e36c29-fcfd-435b-b035-7f9068c535c3" />
 
-
+IN PROGRESS:
+ETERNATUS VMAX
+ZACIAN DOLLS

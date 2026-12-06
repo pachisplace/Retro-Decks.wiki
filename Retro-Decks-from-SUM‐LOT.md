@@ -1,5 +1,8 @@
 SUM-LOT is for many reasons one of my favourite, nostalgic formats of all time. Spanning a time in my life where I'd graduated, I just started working at an LGS and my first pre-release as Staff was S&M. I made so many friends, many of whom are still some of my best friends today, and overall it helped pioneer my early 20's - allowing me the gateway to some of my best experiences in life, such as staffing multiple World Championships and Head Judging International Championships. The love I have for the game during this period, how childlike it made me feel again, and how it completely re-invigorated my love for Pokemon that I'd had my entire life is something I will never, ever forget. My most played format, one of the greatest of all time, here are my lists from SUM through to LOT. 
 
+<img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/3b589422-483c-4f39-b2e8-35eb2b0c0178" />
+
+
 DeciZoroTails SUM-LOT (My Favourite Deck of all time)
 
 ![DeciZoroTailsLOT](https://github.com/pachisplace/Retro-Decks/assets/139021695/faba1b28-4d1e-49e4-a233-e82e2281f414)

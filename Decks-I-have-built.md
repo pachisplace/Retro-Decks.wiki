@@ -1,4 +1,4 @@
 Scarlet & Violet - Ascended Heroes:
 
-Gardevoir EX
-Joltik Box
+* Gardevoir EX
+* Joltik Box

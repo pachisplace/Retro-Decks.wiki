@@ -1,1 +1,0 @@
-Planned format for SWSH decks/era.

@@ -6,5 +6,6 @@ Because of the way that I personally think ADP warped the format at it's early s
 
 Please enjoy checking out my SwSh - CRZ lists! 
 
-<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/0c811a8a-dbdc-4150-b452-e8fac0146b5b" />
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/85e36c29-fcfd-435b-b035-7f9068c535c3" />
+
 
